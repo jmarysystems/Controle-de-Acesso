@@ -1,5 +1,5 @@
 // Shell: login, layout e rotas.
-import { sb, sair, sessao, meuPerfil, entrar } from './api.js';
+import { sb, sair, sessao, meuPerfil, entrar } from './api.js?v=20261223j';
 import { SISTEMA } from './config.js';
 import * as ui from './ui.js';
 import * as permissoes from './views/permissoes.js';
